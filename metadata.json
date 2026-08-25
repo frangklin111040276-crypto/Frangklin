@@ -1,0 +1,8 @@
+{
+  "name": "GPdI CILEDUG",
+  "description": "Aplikasi portal informasi real-time, registrasi anggota, unggah dan unduh berkas admin, serta dukungan notifikasi push instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
